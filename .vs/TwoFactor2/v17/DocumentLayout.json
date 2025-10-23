@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\areas\\identity\\pages\\account\\manage\\enableauthenticator.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\areas\\identity\\pages\\account\\manage\\enableauthenticator.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\areas\\identity\\pages\\account\\manage\\enableauthenticator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\areas\\identity\\pages\\account\\manage\\enableauthenticator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\wwwroot\\js\\qr.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\wwwroot\\js\\qr.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TwoFactor/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TwoFactor/True/SqlTable/dbo.AspNetUserLogins.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|d:\\training roadmap\\part1\\websecurity\\twofactor2\\twofactor2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8E45736C-F8C4-4044-BFFC-ADC0C45E4ED7}|TwoFactor2\\TwoFactor2.csproj|solutionrelative:twofactor2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "qr.js",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\wwwroot\\js\\qr.js",
+              "RelativeDocumentMoniker": "TwoFactor2\\wwwroot\\js\\qr.js",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\wwwroot\\js\\qr.js",
+              "RelativeToolTip": "TwoFactor2\\wwwroot\\js\\qr.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-13T10:48:34.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnableAuthenticator.cshtml.cs",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml.cs",
+              "RelativeDocumentMoniker": "TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml.cs",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml.cs",
+              "RelativeToolTip": "TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAgwLEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T10:47:02.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnableAuthenticator.cshtml",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "RelativeDocumentMoniker": "TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "RelativeToolTip": "TwoFactor2\\Areas\\Identity\\Pages\\Account\\Manage\\EnableAuthenticator.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T10:47:10.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Program.cs",
+              "RelativeDocumentMoniker": "TwoFactor2\\Program.cs",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Program.cs",
+              "RelativeToolTip": "TwoFactor2\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:35:49.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dbo.AspNetUsers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TwoFactor/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "dbo.AspNetUsers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-13T11:02:10.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dbo.AspNetUserLogins.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TwoFactor/True/SqlTable/dbo.AspNetUserLogins.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TwoFactor/True/SqlTable/dbo.AspNetUserLogins.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-13T11:02:02.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\appsettings.json",
+              "RelativeDocumentMoniker": "TwoFactor2\\appsettings.json",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\appsettings.json",
+              "RelativeToolTip": "TwoFactor2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-11T11:56:13.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TwoFactor2\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TwoFactor2\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:52:19.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TwoFactor2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TwoFactor2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T11:40:02.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TwoFactor2\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TwoFactor2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:12:32.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "TwoFactor2\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "TwoFactor2\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T11:52:06.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "TwoFactor2\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\training roadmap\\part1\\WebSecurity\\TwoFactor2\\TwoFactor2\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "TwoFactor2\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-11T11:21:57.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
